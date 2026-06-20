@@ -108,11 +108,11 @@ public class GameCanvas extends Canvas{
     private void loadLevel(){
         Brick.setGridSize(20, 10);
         Color[] colors = {
-                Color.web("#C2E1C2"), // 1. Ряд 2: Светло-шалфейный (очень нежный, пастельный топ)
-                Color.web("#A3D1A3"), // 2. Ряд 3: Мягкий мятно-зелёный
-                Color.web("#80B780"), // 3. Ряд 4: Приглушённый лиственный
-                Color.web("#5C9C5C"), // 4. Ряд 5: Спокойный травяной
-                Color.web("#3B7A3B"), // 5. Ряд 6: Глубокий лесной
+                Color.web("#C2E1C2"),
+                Color.web("#A3D1A3"),
+                Color.web("#80B780"),
+                Color.web("#5C9C5C"),
+                Color.web("#3B7A3B"),
                 Color.web("#225522")
         };
 
